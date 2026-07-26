@@ -20,14 +20,6 @@ The same shortcut also works while idle: it kicks off a new assistant turn from 
 
 ## Installation
 
-### From local clone
-
-```bash
-pi install /path/to/pi-retry
-```
-
-### From GitHub
-
 ```bash
 pi install git:github.com/arcanemachine/pi-retry
 ```
@@ -36,6 +28,18 @@ pi install git:github.com/arcanemachine/pi-retry
 
 ```bash
 pi install npm:@arcanemachine/pi-retry
+```
+
+### From local clone
+
+```bash
+pi install /path/to/pi-retry
+```
+
+Or load the source entrypoint directly during development:
+
+```bash
+pi -e /path/to/pi-retry/src/index.ts
 ```
 
 ## Configuration
