@@ -12,6 +12,8 @@ A Pi extension for:
 - resuming from an accidentally/intentionally stopped assistant response without typing `continue`, or
 - nudging a new assistant turn from the current context when idle, without typing anything into the editor.
 
+> Like this extension? See [my other Pi extensions](https://github.com/arcanemachine/pi-projects).
+
 ## Why?
 
 A provider may route through multiple upstream providers, and one of them may be slow. By "retrying" the request, the request is re-sent and will hopefully be routed to a faster provider during the retry.
