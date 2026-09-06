@@ -4,13 +4,16 @@
 
 Commit when a task is completed.
 
-## Sanity checks (recommended)
+## Verification
+
+Run before completion:
 
 ```bash
+npm run format:check
 npm run typecheck
 npm run test
 npm run build
-npm run format
+npm pack --dry-run
 ```
 
 ## Release checklist
