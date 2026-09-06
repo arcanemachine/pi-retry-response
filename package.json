@@ -1,6 +1,6 @@
 {
   "name": "@arcanemachine/pi-retry",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Pi extension to re-prompt or nudge the current assistant turn with a shortcut (default Ctrl+Alt+R)",
   "type": "module",
   "scripts": {
@@ -45,6 +45,7 @@
   "files": [
     "src",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE.md",
     "logo.jpg"
   ],

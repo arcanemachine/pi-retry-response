@@ -13,6 +13,15 @@ npm run build
 npm run format
 ```
 
+## Release checklist
+
+Before each release:
+
+1. Update `CHANGELOG.md` with the release notes.
+2. Run the sanity checks above.
+3. Verify the package contents with `npm pack --dry-run`.
+4. Commit the release changes before publishing.
+
 ## Commit Style
 
 Use Conventional Commits:
